@@ -6,6 +6,7 @@ Fedict supports officially the following Linux distributions:
 - Red Hat / CentOS (two most recent versions)
 - openSUSE (two most recent Leap versions; NOT tumbleweed)
 - Fedora (two most recent versions)
+- Linux Mint (two most recent versions; *not* the LMDE version)
 
 For older versions of the above distributions, the existing packages are
 not removed, but they are also not updated; if you run an unsupported
@@ -24,7 +25,8 @@ packaging of the official middleware:
 - For FreeBSD, install
   [security/libbeid](https://svnweb.freebsd.org/ports/head/security/libbeid/)
   from the ports system.
-- For Gentoo Linux, install [app-crypt/eid-mw](https://packages.gentoo.org/packages/app-crypt/eid-mw)
+- For Gentoo Linux, emerge
+  [app-crypt/eid-mw](https://packages.gentoo.org/packages/app-crypt/eid-mw)
 
 Maintainers of other distributions are invited to open an issue against
 this project with a request to update the above list.
