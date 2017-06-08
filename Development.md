@@ -1,0 +1,172 @@
+# Developing for the Belgian eID
+
+## Overview
+
+The Belgian electronic ID card is an ISO 7816-compliant contact smart
+card that can be read by most standard cardreaders available today.
+
+Working with the card can be done in any number of ways; which way is
+best depends on the used platform and the needs of the application.
+
+Most applications will either want to read specific data off the card,
+authenticate the user to their eID, or allow the user to digitally sign
+a document with the eID. This document will provide some insight in how
+to do all three, with pointers to further documentation.
+
+## Reading data off the card
+
+The recommended way to do this is to use the PKCS#11 module that is
+provided as part of the official eID software as downloaded from the
+[eID website](https://eid.belgium.be/).
+
+PKCS#11 is a standard cryptographic API which allows applications to
+offload certain cryptographic operations to alternative hardware or
+software implementations. It is used in the context of the eID to
+support cryptographic signatures (see below); however, the PKCS#11
+standard also allows for reading "data", and this feature is used in the
+official eID software to offer applications the ability to read identity
+information off the card.
+
+Note that there are also some alternative PKCS#11 implementations in
+existence which support the Belgian eID. While these alternative
+implementations support the cryptographic operations, they usually do
+not support the identity information. Therefore, they cannot be used to
+read data off the card.
+
+For more information on how to read identity information from the card,
+see the [examples
+directory](https://github.com/Fedict/eid-mw/tree/master/doc/sdk/examples)
+in the eID software code repository. Additionally, the [card data
+document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/beidsdk_card_data.pdf)
+explains which field names to use to get the correct data off the card.
+
+For more information on how PKCS#11 works, read the [PKCS#11 API
+documentation](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/pkcs-11v2-11r1.pdf).
+
+While the PKCS#11 API provides a method to read data off the card that
+is not too complicated to use once one is used to it, its background as
+what is mainly a cryptographic API mean that getting data off the card
+in this manner may be a bit difficult for the unexperienced developer.
+To remedy this a bit, the core functionality of the native eid-viewer
+implementations, first released with version 4.2 of the eID software, is
+implemented as a library that can be used from C, C#, or Objective-C. It
+presents an event-based interface to reading the card; that is,
+applications need to simply configure themselves, tell the library what
+information they're interested in, and then wait for data to arrive. It
+is written on top of the PKCS#11 API.
+
+While the eid-viewer API is easier to use, due to the fact that it
+always reads all information off the card, it is not as efficient as
+using the PKCS#11 API directly.
+
+More information about this API implementation (and how to use it) can
+be found in the [eid-viewer library
+documentation](https://dist.eid.belgium.be/releases/eidviewer/).
+
+For applications that simply need to read data from the card and store
+it for later use, the eID viewer supports an XML format that is defined
+in an [XSD
+file](https://github.com/Fedict/eid-mw/blob/master/plugins_tools/eid-viewer/eidv4.xsd).
+This format can be generated as well as consumed by the eid-viewer API;
+additionally, the eid-viewer has a drag-and-drop functionality where the
+user can drag the eID data by starting a drag from the eid-viewer's
+photo UI element. Since the XML format is not signed, however, this
+method is *not* appropriate in cases where a proof of identitity (as
+opposed to an indication of identity) is required.
+
+## Authentication
+
+Authenticating a user with an eID on the web can be done in one of two
+ways:
+
+- The user may install the eID software on their webbrowser. Once this
+  has been done, they can authenticate themselves against a server which
+  asks for a certificate under one of the [Belgian root
+  certificates](https://repository.eid.belgium.be). This approach is
+  used by [CSAM](https://www.csam.be), the Belgian federal
+  authentication service. Since the authentication certificate contains
+  the user's name and national registry number, this information is
+  available to applications that use this method of authenticating.
+  Additionally, since the national registry number is based on (amongst
+  other things) the user's date of birth and gender, that information is
+  also available to the web server. If more information is needed, then
+  this method is not appropriate.
+- The webserver may provide in-browser code (e.g., a Java applet, or
+  some javascript code in cooperation with a browser add-on) which
+  allows the user to log on to their card, sign data, and provide
+  identity information to the webserver. Due to the direct access of the
+  card, this method allows to provide more information that is found on
+  the card than the mutual SSL method. An
+  [eid-applet](https://github.com/Fedict/eid-applet) exists which
+  implements this; however, due to the removal of support for Java
+  applets in most browsers these days, the use of the eID applet is now
+  deprecated. Some third-party providers have implemented other
+  alternatives which work in essentially the same manner; however, as a
+  government service, we cannot link to these third-party providers.
+
+For custom applications that want to use the Mutual SSL method, it is
+recommended that a cryptographic API is used which uses the eID
+software. Examples of this include (note that this list is incomplete):
+
+- Microsoft's
+  [CryptoAPI](https://technet.microsoft.com/en-us/library/cc962093.aspx)
+- Apple's
+  [NSURLConnection](https://developer.apple.com/documentation/foundation/nsurlconnection)
+  for HTTP connections, or the Common Crypto framework for lower-level
+  options
+- Mozilla's
+  [NSS](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS)
+  library, when configured with the PKCS#11 module
+- OpenSSL with the [PKCS#11
+  engine](https://github.com/OpenSC/engine_pkcs11) and the PKCS#11
+  module
+
+All these options implement standard TLS communication in ways that
+allow a user who has installed the eID middleware to authenticate with
+their eID card.
+
+Note that authentication should be done with the authentication
+certificate and private key, *never* with the signature key or
+certificate.
+
+## Digitally signing data with the card
+
+To digitally sign documents or data with the card, it is recommended
+that the same cryptographic API's as enumerated in the previous section
+are used. However, please note the following:
+
+- Digitally signing data should be done with the Signature certificate
+  and private key, *never* with the authentication key or certificate.
+- The card requires that a PIN code be entered anew *for every
+  signature operation*: while it is possible to cache the PIN code on
+  the card for signing data with the authentication certificate, this is
+  not true for signing data with the signature certificate. The card
+  implements this requirement by requiring that the "sign with signature
+  key" instruction is preceded *immediately* by the instruction to send
+  the PIN code to the card. It is therefore not possible to send the PIN
+  code *before* selecting any algorithms. Unfortunately, however, that
+  is precisely what Microsoft's CryptoAPI and Apple's API sets attempt
+  to do. As such, these implementation only allow the default hashing
+  and padding algorithms to be used with the signature certificate.
+
+## Test environments
+
+In previous years, the option to order test eID cards for developers
+existed. However, this is no longer the case; existing cards will
+continue to function, but new cards cannot be ordered anymore. We
+currently recommend that developers use their own eID card to test their
+software. Since it is not possible to write to the card, this should not
+be a dangerous operation. Developers who wish to test signing, however,
+should take note of the maximum allowed number of incorrect PIN codes
+(three) implemented by the card.
+
+Developers who wish to test functionality that is not provided
+immediately by their own personal card can override certain content on
+the card by way of the [test cards
+framework](https://github.com/Fedict/eid-test-cards). In addition, the
+test cards framework can be combined with the [eID test
+CA](https://github.com/Fedict/eid-test-ca) implementation, which allows
+to generate certificates and signature algorithms other than the ones on
+the card itself. By using the test CA, developers can test verification
+of cards with SHA256 signatures even if they own SHA1 cards themselves,
+or vice versa, and other similar things.
