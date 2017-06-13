@@ -1,9 +1,10 @@
 Fedict supports officially the following Linux distributions:
 
 - Ubuntu (most recent version plus the two most recent LTS versions)
+- Linux Mint (two LTS versions that were based on the supported Ubuntu versions; NOT the LMDE version)
 - Debian (two most recent versions)
 - Red Hat / CentOS (two most recent versions)
-- openSUSE (two most recent versions)
+- openSUSE (two most recent Leap versions; NOT tumbleweed)
 - Fedora (two most recent versions)
 
 For older versions of the above distributions, the existing packages are
