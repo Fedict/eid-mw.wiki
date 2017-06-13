@@ -23,6 +23,7 @@ packaging of the official middleware:
 - For FreeBSD, install
   [security/libbeid](https://svnweb.freebsd.org/ports/head/security/libbeid/)
   from the ports system.
+- For Gentoo Linux, install [app-crypt/eid-mw](https://packages.gentoo.org/packages/app-crypt/eid-mw)
 
 Maintainers of other distributions are invited to open an issue against
 this project with a request to update the above list.
