@@ -171,3 +171,11 @@ to generate certificates and signature algorithms other than the ones on
 the card itself. By using the test CA, developers can test verification
 of cards with SHA256 signatures even if they own SHA1 cards themselves,
 or vice versa, and other similar things.
+
+## Support
+
+For help with developing for the eID, please use the [eid-middleware-dev](https://groups.google.com/forum/#!forum/eid-middleware-dev) Google Group.
+
+If you wish to send patches to the eID middleware itself, or you think you
+have found a bug in the middleware, please use the github infrastructure
+(issues and pull requests) to report them.
