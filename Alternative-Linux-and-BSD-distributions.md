@@ -31,6 +31,13 @@ packaging of the official middleware:
 Maintainers of other distributions are invited to open an issue against
 this project with a request to update the above list.
 
+If all else fails, or if you prefer it, you can also compile the
+middleware from source. The git repository has signed tags; there are
+signed tarballs on [dist.eid.belgium.be](https://dist.eid.belgium.be);
+and the official [distribution page](https://eid.belgium.be) ships the
+source too, but not signed other than by HTTPS. Use whichever you
+prefer.
+
 Having said that, as Fedict has no influence over any patches that
 third-party distributors may apply to their version of the eID
 middleware, no support is provided by Fedict towards using these
