@@ -10,9 +10,9 @@ This page just lists the platforms that we support, with some properties about t
 
 # Linux
 
-C++14 implementation complete in GCC 5, default in 6.1 and above
-C++11 implementation complete in GCC 4.8.1, not sure about libstdc++
-C11 implementation complete in GCC 4.9, glibc 2.16
+* C++14 implementation complete in GCC 5, default in 6.1 and above
+* C++11 implementation complete in GCC 4.8.1, not sure about libstdc++
+* C11 implementation complete in GCC 4.9, glibc 2.16
 
 ## Debian
 
