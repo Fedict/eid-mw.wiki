@@ -42,11 +42,15 @@ This page just lists the platforms that we support, with some properties about t
 
 ## OpenSUSE
 
-* Leap 42.1:
+* Leap 42.1 (being dropped):
     * gcc: 4.8.5
     * GTK: 3.16.7
     * OpenSSL: 1.0.1
 * Leap 42.2:
+    * gcc: 4.8.5
+    * GTK: 3.20.10
+    * OpenSSL: 1.0.2
+* Leap 42.3:
     * gcc: 4.8.5
     * GTK: 3.20.10
     * OpenSSL: 1.0.2
