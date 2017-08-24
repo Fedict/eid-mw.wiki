@@ -152,15 +152,6 @@ are used. However, please note the following:
 
 ## Test environments
 
-In previous years, the option to order test eID cards for developers
-existed. However, this is no longer the case; existing cards will
-continue to function, but new cards cannot be ordered at the moment. We
-currently recommend that developers use their own eID card to test their
-software. Since it is not possible to write to the card, this should not
-be a dangerous operation. Developers who wish to test signing, however,
-should take note of the maximum allowed number of incorrect PIN codes
-(three) implemented by the card.
-
 Developers who wish to test functionality that is not provided
 immediately by their own personal card can override certain content on
 the card by way of the [test cards
@@ -171,6 +162,8 @@ to generate certificates and signature algorithms other than the ones on
 the card itself. By using the test CA, developers can test verification
 of cards with SHA256 signatures even if they own SHA1 cards themselves,
 or vice versa, and other similar things.
+
+In case the test cards framework does not suffice, a physical test card can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-eid-testing-cards)
 
 ## Support
 
