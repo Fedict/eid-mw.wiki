@@ -1,3 +1,2 @@
-This information is now maintained as a [[FAQ
-item|https://eid.belgium.be/en/installation-and-removal#7314]] on the official
+This information is now maintained as a [[FAQ item|https://eid.belgium.be/en/installation-and-removal#7314]] on the official
 eID website.
