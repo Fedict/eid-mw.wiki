@@ -165,6 +165,24 @@ or vice versa, and other similar things.
 
 In case the test cards framework does not suffice, a physical test card can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-eid-testing-cards)
 
+## Raw access
+
+If the above methods of accessing the card do not apply (e.g., because
+the development is for a platform that the PKCS#11 module does not
+support), then developing your own API may be required. To do so, the
+card specifications are available through two documents:
+
+* The [Card Applet Reference
+  Manual](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Public_Belpic_Applet_v1%207_Ref_Manual%20-%20A01.pdf)
+  document the APDU commands supported by the card
+* The [Card
+  Content document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/belgian_electronic_identity_card_content_v2.8.a.pdf)
+  documents the card filesystem, documenting the names and structures of
+  the various EFs on the card.
+
+The two documents assume a general familiarity with smartcards and
+ISO-7816.
+
 ## Support
 
 For help with developing for the eID, please use the [eid-middleware-dev](https://groups.google.com/forum/#!forum/eid-middleware-dev) Google Group.
