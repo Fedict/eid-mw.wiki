@@ -163,7 +163,7 @@ the card itself. By using the test CA, developers can test verification
 of cards with SHA256 signatures even if they own SHA1 cards themselves,
 or vice versa, and other similar things.
 
-In case the test cards framework does not suffice, a physical test card can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-eid-testing-cards)
+In case the test cards framework does not suffice, a physical test card can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards)
 
 ## Raw access
 
