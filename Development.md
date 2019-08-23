@@ -152,18 +152,16 @@ are used. However, please note the following:
 
 ## Test environments
 
-Developers who wish to test functionality that is not provided
-immediately by their own personal card can override certain content on
-the card by way of the [test cards
-framework](https://github.com/Fedict/eid-test-cards). In addition, the
+A set of test cards can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards)
+
+There is also a [test cards
+framework](https://github.com/Fedict/eid-test-cards) for a previous generation of test cards, which is now no longer maintained. In addition, the
 test cards framework can be combined with the [eID test
 CA](https://github.com/Fedict/eid-test-ca) implementation, which allows
 to generate certificates and signature algorithms other than the ones on
 the card itself. By using the test CA, developers can test verification
 of cards with SHA256 signatures even if they own SHA1 cards themselves,
-or vice versa, and other similar things.
-
-In case the test cards framework does not suffice, a physical test card can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards)
+or vice versa, and other similar things. This test CA, however, is also no longer maintained.
 
 ## Raw access
 
