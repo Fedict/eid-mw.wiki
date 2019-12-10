@@ -152,7 +152,8 @@ are used. However, please note the following:
 
 ## Test environments
 
-A set of test cards can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards)
+A set of test cards can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). More information and tooling for the test cards can be found at [zetescards](https://eiddevcards.zetescards.be/)
+
 
 There is also a [test cards
 framework](https://github.com/Fedict/eid-test-cards) for a previous generation of test cards, which is now no longer maintained. In addition, the
