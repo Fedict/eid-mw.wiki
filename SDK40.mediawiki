@@ -49,11 +49,14 @@ More information:
   * Digital signatures: eid-dss (http://github.com/Fedict/eid-dss)
 
 == Test environment ==
+A set of test cards can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). More information and tooling for the test cards can be found at [zetescards](https://eiddevcards.zetescards.be/)
 
-There is a debugging environment that allows you to:
 
-* Create virtual cards to return data which is not the same as the data on the card
-* Change the signing algorithm to SHA256
-* Perform certificate status checks against a live (local) OCSP server.
-
-The debugging environment consists of two parts: a virtual card tool, and a docker image for the OCSP part and the resigning. For the former, please go to the [https://github.com/Fedict/eid-test-cards eid-test-cards] project; for the latter, more information can be found at the [https://hub.docker.com/r/fedict/eid-test-ca/ docker hub].
+There is also a [test cards
+framework](https://github.com/Fedict/eid-test-cards) for a previous generation of test cards, which is now no longer maintained. In addition, the
+test cards framework can be combined with the [eID test
+CA](https://github.com/Fedict/eid-test-ca) implementation, which allows
+to generate certificates and signature algorithms other than the ones on
+the card itself. By using the test CA, developers can test verification
+of cards with SHA256 signatures even if they own SHA1 cards themselves,
+or vice versa, and other similar things. This test CA, however, is also no longer maintained.
