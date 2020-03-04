@@ -11,7 +11,7 @@ The eID Middleware 4.1 has been released and can be found here:<BR>
 [https://eid.belgium.be/en/using_your_eid/installing_the_eid_software]<BR>
 
 The 4.1 eID SDK can be found inside the eID middleware source tree:<BR>
-[https://github.com/Fedict/eid-mw/tree/master/doc/sdk]<BR>
+[https://github.com/Fedict/eid-mw/tree/v4.4/doc/sdk]<BR>
 
 ==Content==
 
