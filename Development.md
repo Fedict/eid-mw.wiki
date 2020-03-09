@@ -41,7 +41,7 @@ document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/bei
 explains which field names to use to get the correct data off the card.
 
 For more information on how PKCS#11 works, read the [PKCS#11 API
-documentation](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/pkcs-11v2-11r1.pdf).
+documentation](https://github.com/Fedict/eid-mw/blob/v4.1/doc/sdk/documentation/pkcs-11v2-11r1.pdf).
 
 While the PKCS#11 API provides a method to read data off the card that
 is not too complicated to use once one is used to it, its background as
