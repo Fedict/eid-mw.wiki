@@ -1,1 +1,3 @@
-Welcome to the eid-mw wiki!
+# Announcement applet 1.8
+An official communication will soon be sent to developers to announce the planned release of a new version of the card applet (version 1.8, whereas the current applet version is 1.7).
+More information can be found on the [Applet 1.8](https://github.com/Fedict/eid-mw/wiki/Applet-1.8) page
