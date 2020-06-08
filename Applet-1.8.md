@@ -1,9 +1,9 @@
-#Announcement applet 1.8
+# Announcement applet 1.8
 An official communication will soon be sent to developers to announce the planned release of a new version of the card applet (version 1.8, whereas the current applet version is 1.7).
 
 # Features
 A short description of the most relevant changes for third party developers will be given below.
-For more in-depth technical descriptions, please refer to the <BR>[https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Public_Belpic_Applet_v1%208_Ref_Manual_v1%20.pdf new applet],<BR>[https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Belgian%20Electronic%20Identity%20Card%20content%20v5_01.pdf chip content]<BR> and [https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/ID_ADRESSE_File_applet1_8_v1.pdf<BR> file content] specifications.
+For more in-depth technical descriptions, please refer to the [new applet](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Public_Belpic_Applet_v1%208_Ref_Manual_v1%20.pdf), [chip content](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Belgian%20Electronic%20Identity%20Card%20content%20v5_01.pdf) and [file content](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/ID_ADRESSE_File_applet1_8_v1.pdf) specifications.
 
 -) Use of Elliptic Curve.
 Signatures (both for authentication and non-repudiation) created with applet 1.8 cards will be ECDSA P-384 signatures.
@@ -24,7 +24,7 @@ As the card public key (and its indirect RN signature) are now present on the ca
 
 
 # SDK
-The eID middleware has been updated to handle the applet 1.8 cards, this updated version can be downloaded here: [https://github.com/Fedict/eid-mw/releases/download/v5.0.4/Belgium.eID-QuickInstaller.5.0.4.5076.exe Belgium.eID-QuickInstaller.5.0.4.5076.exe]
+The eID middleware has been updated to handle the applet 1.8 cards, this updated version can be downloaded here: [Belgium.eID-QuickInstaller.5.0.4.5076.exe](https://github.com/Fedict/eid-mw/releases/download/v5.0.4/Belgium.eID-QuickInstaller.5.0.4.5076.exe)
 
 A new SDK (SDK 5.0) is available that can handle applet 1.8 cards, its pkcs#11 libraries are part of the above eID middleware,
 Its manual can be found here: https://github.com/Fedict/eid-mw/tree/master/doc/sdk
