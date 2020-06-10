@@ -3,7 +3,7 @@ An official communication will soon be sent to developers to announce the planne
 
 # Features
 A short description of the most relevant changes for third party developers will be given below.
-For more in-depth technical descriptions, please refer to the [new applet](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Public_Belpic_Applet_v1%208_Ref_Manual_v1%20.pdf), [chip content](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Belgian%20Electronic%20Identity%20Card%20content%20v5_01.pdf) and [file content](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/ID_ADRESSE_File_applet1_8_v1.pdf) specifications.
+For more in-depth technical descriptions, please refer to the [new applet](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/Public_Belpic_Applet_v1%208_Ref_Manual_v1%20.pdf), [chip content](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/Belgian%20Electronic%20Identity%20Card%20content%20v5_01.pdf) and [file content](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/ID_ADRESSE_File_applet1_8_v1.pdf) specifications.
 
 - Use of Elliptic Curve.
 Signatures (both for authentication and non-repudiation) created with applet 1.8 cards will be ECDSA P-384 signatures.
