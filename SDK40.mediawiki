@@ -17,7 +17,7 @@ The 4.1 eID SDK can be found inside the eID middleware source tree:<BR>
 
 This 4.1 eidmw SDK will break radically with the older 2.x and 3.5 SDK API's.<BR>
 We will no longer define our own API, but in fact use the cryptografic token interface standard PKCS#11 v2.11 API.<BR>
-The PKCS#11 v2.11 specification can be found inside the "documentation" folder in the SDK directory, the file [https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/pkcs-11v2-11r1.pdf pkcs-11v2-11r1.pdf]
+The PKCS#11 v2.11 specification can be found inside the "documentation" folder in the SDK directory, the file [https://github.com/Fedict/eid-mw/blob/v4.4/doc/sdk/documentation/pkcs-11v2-11r1.pdf pkcs-11v2-11r1.pdf]
 
 The PKCS#11 v2.11 API will allow you to check for detected cardreaders and card and will allow to retrieve data from the card (either as full files and certificates, or parsed data within these files e.g. first name), sign data with the card,.. .
 
