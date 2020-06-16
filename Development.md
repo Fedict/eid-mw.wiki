@@ -40,8 +40,10 @@ in the eID software code repository. Additionally, the [card data
 document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/beidsdk_card_data.pdf)
 explains which field names to use to get the correct data off the card.
 
-For more information on how PKCS#11 works, read the [PKCS#11 API
-documentation](https://github.com/Fedict/eid-mw/blob/v4.1/doc/sdk/documentation/pkcs-11v2-11r1.pdf).
+For more information on how PKCS#11 works, read the PKCS#11 API
+documentation:
+* [PKCS#11v2.11](https://github.com/Fedict/eid-mw/blob/v4.1/doc/sdk/documentation/pkcs-11v2-11r1.pdf)for SDK 4.0.
+* [PKCS#11v2.40](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/pkcs11-base-v2.40.pdf)for SDK 5.0.
 
 While the PKCS#11 API provides a method to read data off the card that
 is not too complicated to use once one is used to it, its background as
