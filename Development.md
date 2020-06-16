@@ -167,10 +167,10 @@ card specifications are available through two documents:
 
 For Applet 1.7 Cards:
 * The [Card Applet Reference
-  Manual](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Public_Belpic_Applet_v1%207_Ref_Manual%20-%20A01.pdf)
+  Manual](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.7%20eID%20Cards/Public_Belpic_Applet_v1%207_Ref_Manual%20-%20A01.pdf)
   document the APDU commands supported by the card
 * The [Card
-  Content document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/belgian_electronic_identity_card_content_v2.8.a.pdf)
+  Content document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.7%20eID%20Cards/belgian_electronic_identity_card_content_v2.8.a.pdf)
   documents the card filesystem, documenting the names and structures of
   the various EFs on the card.
 
