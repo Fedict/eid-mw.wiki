@@ -2,11 +2,11 @@ This page just lists the platforms that we support, with some properties about t
 
 # Windows
 
-* Visual Studio 2015 (and above) support C11 & C++14
+* Visual Studio 2017 (and above) support C11 & C++14
 
 # macOS
 
-* Clang supports C11 & C++14. Version is clearly specified on the clang website, but apple in their "wisdom" decided to change that; so it's totally unclear which version of xcode contains the correct version of clang.
+* XCode Version 10
 
 # Linux
 
