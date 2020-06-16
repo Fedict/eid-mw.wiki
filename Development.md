@@ -64,9 +64,8 @@ be found in the [eid-viewer library
 documentation](https://dist.eid.belgium.be/releases/eidviewer/).
 
 For applications that simply need to read data from the card and store
-it for later use, the eID viewer supports an XML format that is defined
-in an [XSD
-file](https://github.com/Fedict/eid-mw/blob/master/plugins_tools/eid-viewer/eidv4.xsd).
+it for later use, the eID viewer supports an XML format that is defined 3
+in an [XSD File](https://github.com/Fedict/eid-mw/blob/eid-mw master/plugins_tools/eid-viewer/xml/eidv4.xsd).
 This format can be generated as well as consumed by the eid-viewer API;
 additionally, the eid-viewer has a drag-and-drop functionality where the
 user can drag the eID data by starting a drag from the eid-viewer's
