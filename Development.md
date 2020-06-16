@@ -42,8 +42,8 @@ explains which field names to use to get the correct data off the card.
 
 For more information on how PKCS#11 works, read the PKCS#11 API
 documentation:
-* [PKCS#11v2.11](https://github.com/Fedict/eid-mw/blob/v4.1/doc/sdk/documentation/pkcs-11v2-11r1.pdf)for SDK 4.0.
-* [PKCS#11v2.40](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/pkcs11-base-v2.40.pdf)for SDK 5.0.
+* [PKCS#11 v2.11](https://github.com/Fedict/eid-mw/blob/v4.1/doc/sdk/documentation/pkcs-11v2-11r1.pdf) for SDK 4.0.
+* [PKCS#11 v2.40](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/pkcs11-base-v2.40.pdf) for SDK 5.0.
 
 While the PKCS#11 API provides a method to read data off the card that
 is not too complicated to use once one is used to it, its background as
@@ -165,11 +165,21 @@ the development is for a platform that the PKCS#11 module does not
 support), then developing your own API may be required. To do so, the
 card specifications are available through two documents:
 
+For Applet 1.7 Cards:
 * The [Card Applet Reference
   Manual](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Public_Belpic_Applet_v1%207_Ref_Manual%20-%20A01.pdf)
   document the APDU commands supported by the card
 * The [Card
   Content document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/belgian_electronic_identity_card_content_v2.8.a.pdf)
+  documents the card filesystem, documenting the names and structures of
+  the various EFs on the card.
+
+For Applet 1.8 Cards:
+* The [Card Applet Reference
+  Manual](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/Public_Belpic_Applet_v1%208_Ref_Manual_v1%20.pdf)
+  document the APDU commands supported by the card
+* The [Card
+  Content document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/Belgian%20Electronic%20Identity%20Card%20content%20v5_01.pdf)
   documents the card filesystem, documenting the names and structures of
   the various EFs on the card.
 
