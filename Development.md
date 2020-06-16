@@ -151,17 +151,10 @@ are used. However, please note the following:
 
 ## Test environments
 
-A set of test cards can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). More information and tooling for the test cards can be found at [zetescards](https://eiddevcards.zetescards.be/)
+A set of test cards that contain the applet v1.8 will soon be available for order.
+A set of test cards that contain the applet v1.7 can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). 
 
-
-There is also a [test cards
-framework](https://github.com/Fedict/eid-test-cards) for a previous generation of test cards, which is now no longer maintained. In addition, the
-test cards framework can be combined with the [eID test
-CA](https://github.com/Fedict/eid-test-ca) implementation, which allows
-to generate certificates and signature algorithms other than the ones on
-the card itself. By using the test CA, developers can test verification
-of cards with SHA256 signatures even if they own SHA1 cards themselves,
-or vice versa, and other similar things. This test CA, however, is also no longer maintained.
+More information and tooling for the test cards can be found at [zetescards](https://eiddevcards.zetescards.be/)
 
 ## Raw access
 
