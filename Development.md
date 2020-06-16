@@ -143,13 +143,14 @@ are used. However, please note the following:
   operation*: while it is possible to do multiple signing operations
   without re-entering the PIN using the authentication key, this is not
   true for signing data with the signature certificate. 
-- The card requires that the "sign with signature key" instruction is
+- Applet 1.7 cards requires that the "sign with signature key" instruction is
   preceded *immediately* by the instruction to send the PIN code to the
   card. It is therefore not possible to send the PIN code *before*
   selecting any algorithms. Unfortunately, however, that is precisely
   what Microsoft's CryptoAPI and Apple's API sets attempt to do. As
   such, these implementation only allow the default hashing and padding
-  algorithms to be used with the signature certificate.
+  algorithms to be used with the signature certificate.<BR/> Applet 1.8 cards allow 
+a select algoritm instruction in between those commands.
 
 ## Test environments
 
