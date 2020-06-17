@@ -1,5 +1,7 @@
-# Developing for the Belgian eID
+# Announcement applet 1.8
+An [official communication](https://groups.google.com/forum/#!topic/eid-middleware-dev/ja5yHZOB_JM) has been be sent to developers to announce the planned release of a new version of the card applet (version 1.8, whereas the current applet version is 1.7).
 
+# Developing for the Belgian eID
 ## Overview
 
 The Belgian electronic ID card is an ISO 7816-compliant contact smart
