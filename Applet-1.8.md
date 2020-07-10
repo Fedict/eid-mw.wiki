@@ -24,7 +24,7 @@ As the card public key (and its indirect RN signature) are now present on the ca
 
 # SDK
 The eID middleware has been updated to handle the applet 1.8 cards, this updated version can be downloaded here:
-* Windows: [Belgium.eID-QuickInstaller.5.0.4.5076.exe](https://github.com/Fedict/eid-mw/releases/download/v5.0.4/Belgium.eID-QuickInstaller.5.0.4.5076.exe)
+* Windows: [Belgium.eID-QuickInstaller.5.0.6.5104.exe](https://github.com/Fedict/eid-mw/releases/download/v5.0.6/Belgium.eID-QuickInstaller.5.0.6.5104.exe)
 * macOS: [eID-Quickinstaller-5.0.5.dmg](https://github.com/Fedict/eid-mw/releases/download/v5.0.5/eID-Quickinstaller-5.0.5.dmg)
 * Linux:
     * Install the eID middleware from the [eID download page](https://eid.belgium.be/en/linux-eid-software-installation) for your distribution.
