@@ -22,7 +22,7 @@ The PKCS#11 v2.40 specification can be found inside the "documentation" folder i
 
 The PKCS#11 v2.40 API allows you to check for detected cardreaders and cards and will allow to retrieve data from the card (either as full files and certificates, or parsed data within these files e.g. first name), sign data with the card,.. .
 
-Samples on how to use the eidmw SDK 5.0 are present in the SDK at the [examples folder](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/examples doc/sdk/examples)
+Samples on how to use the eidmw SDK 5.0 are present in the SDK at the [examples folder](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/examples)
 
 Automatic signatures checking of the data files or validating certificates will not be done within the PKCS#11 API. 
 
