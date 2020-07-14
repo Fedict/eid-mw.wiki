@@ -6,7 +6,7 @@ Version 5.0 of the eID Middleware (the eID Middleware contains libraries used by
 
 ## Getting the SDK
 
-The download links for the eID Middleware 5.0 can be found on page [Applet-1.8](https://github.com/Fedict/eid-mw/wiki/Applet-1.8 Applet-1.8)
+The download links for the eID Middleware 5.0 can be found on page [Applet-1.8](https://github.com/Fedict/eid-mw/wiki/Applet-1.8)
 
 The eID SDK 5.0 can be found inside the eID middleware source tree: [SDK 5.0](https://github.com/Fedict/eid-mw/blob/master/doc/sdk)
 Its manual can be found here: [beidsdk_card_data.pdf](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/beidsdk_card_data.pdf)
