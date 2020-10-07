@@ -65,7 +65,7 @@ using the PKCS#11 API directly.
 
 More information about this API implementation (and how to use it) can
 be found in the [eid-viewer library
-documentation](https://dist.eid.belgium.be/releases/eidviewer/).
+documentation](https://fedict.github.io/eid-mw/).
 
 For applications that simply need to read data from the card and store
 it for later use, the eID viewer supports an XML format that is defined 
