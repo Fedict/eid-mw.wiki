@@ -45,5 +45,5 @@ Its manual can be found here: [beidsdk_card_data.pdf](https://github.com/Fedict/
 
 
 # Test environment
-A set of test cards that contain the applet v1.8 will soon be available for order on https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards.
+A set of test cards that contain the applet v1.8 is available for order on https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards.
 More information and tooling for the test cards can be found at [zetescards](https://eiddevcards.zetescards.be/)
