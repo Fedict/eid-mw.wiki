@@ -31,5 +31,5 @@ Automatic signatures checking of the data files or validating certificates will 
 eIDMW SDK 5.0 is backwards compatible with eIDMW SDK 4.x.
 
 ## Test environment
-A set of test cards will become available for ordering through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). 
+A set of test cards is available for ordering through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). 
 More information and tooling for the test cards can be found at [zetescards](https://eiddevcards.zetescards.be/)
