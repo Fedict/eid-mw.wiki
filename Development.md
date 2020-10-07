@@ -156,8 +156,9 @@ a select algoritm instruction in between those commands.
 
 ## Test environments
 
-A set of test cards that contain the applet v1.8 will soon be available for order.
-A set of test cards that contain the applet v1.7 can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). 
+A set of test cards that contain the applet v1.8 are currently available for pre-order, and will be shipped when they are available.  
+A set of test cards that contain the applet v1.7 are available for order.  
+Both sets of cards can be ordered through [the easysign website](https://www.eazysign.be/en/eazyset-your-set-of-eid-testing-cards). 
 
 More information and tooling for the test cards can be found at [zetescards](https://eiddevcards.zetescards.be/)
 
