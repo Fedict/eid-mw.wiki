@@ -3,7 +3,8 @@
 ## Due to a policy change enforced by the CA/B forum (browser community and CA’s), the Belgian Root CA 2,3 and 4 will no longer be automatically trusted by the browsers.
 
 We’ve been allowed until November 4th to take mitigating actions.
-We wish to emphasize that these certificates are not part of the certificate chain on the eID.
+We wish to emphasize that these certificates are not part of the certificate chain on the eID card. 
+(The Belgian root certificates on the eID card are the self-signed versions)
 Although this change should not impact the use of eID, side effects are possible depending on the end user configuration and browser behaviour.
 
 To mitigate these potential side effects, the following certificates need to be removed from the “certificate stores” of the operating system (Windows, Mac, ...) and the Firefox browser (which has its own certificate store):
