@@ -183,7 +183,7 @@ For Applet 1.8 Cards:
   Manual](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/Public_Belpic_Applet_v1%208_Ref_Manual_v1%20.pdf)
   document the APDU commands supported by the card
 * The [Card
-  Content document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/Belgian%20Electronic%20Identity%20Card%20content%20v5_2.pdf)
+  Content document](https://github.com/Fedict/eid-mw/blob/master/doc/sdk/documentation/Applet%201.8%20eID%20Cards/Belgian%20Electronic%20Identity%20Card%20content%20v5_3.pdf)
   documents the card filesystem, documenting the names and structures of
   the various EFs on the card.
 
