@@ -23,9 +23,9 @@ As the card public key (and its indirect RN signature) are now present on the ca
 - A read by record option that allows for reading the identity and address files data on a per record basis
 
 # SDK
-The eID middleware has been updated to handle the applet 1.8 cards, this updated version can be downloaded here:
-* Windows: [Belgium.eID-QuickInstaller.5.0.6.5104.exe](https://github.com/Fedict/eid-mw/releases/download/v5.0.6/Belgium.eID-QuickInstaller.5.0.6.5104.exe)
-* macOS: [eID-Quickinstaller-5.0.5.dmg](https://github.com/Fedict/eid-mw/releases/download/v5.0.5/eID-Quickinstaller-5.0.5.dmg)
+The eID middleware has been updated to handle the applet 1.8 cards, this updated version (v5.x) can be downloaded here:
+* Windows: From [eid.belgium.be](https://eid.belgium.be)
+* macOS: From [eid.belgium.be](https://eid.belgium.be)
 * Linux:
     * Install the eID middleware from the [eID download page](https://eid.belgium.be/en/linux-eid-software-installation) for your distribution.
     * Enable the "continuous" repository:
