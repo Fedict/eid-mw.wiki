@@ -85,8 +85,8 @@ ways:
 - Using mutual SSL: The user may install the eID software on their OS,
   so the webbrowser can use it. Once this has been done, they can
   authenticate themselves against a server which asks for a certificate
-  under one of the [Belgian root
-  certificates](https://repository.eid.belgium.be). This approach is
+  under one of the Belgian [root](https://repository.eidpki.belgium.be)
+  [certificates](https://repository.eid.belgium.be). This approach is
   used by [CSAM](https://www.csam.be), the Belgian federal
   authentication service. Since the authentication certificate contains
   the user's name and national registry number, this information is
