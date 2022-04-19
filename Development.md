@@ -77,6 +77,30 @@ photo UI element. Since the XML format is not signed, however, this
 method is *not* appropriate in cases where a proof of identitity (as
 opposed to an indication of identity) is required.
 
+### In a browser context
+
+When trying to read data from the card in a website (browser) context, the
+above does not work, as it would either require direct access to the PKCS#11
+module from the browser context, or access from the webserver to the user's
+card (both of which are not possible).
+
+Instead, the following options exist:
+
+* If nothing more than the user's name, surname, RRN number, date of birth,
+or gender are required, then one can perform an authentication (see below); the
+certificate contains the name, surname, and RRN number, and the date of birth
+as well as the user's gender are encoded in the RRN number.
+* If *proof* of identity is not required, then using the drag-and-drop functionality
+of the eID viewer may suffice (see above)
+* If these two options do not suffice, then a browser addon using
+[Native Messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging)
+APIs may be appropriate. The native component of the addon can then use the
+PKCS#11 APIs to read from the card, and the addon can pass it through the webpage
+using normal WebExtension APIs
+
+Note that there are also a few third-party commercial identity providers who have
+implemented the third of the above three options.
+
 ## Authentication
 
 Authenticating a user with an eID on the web can be done in one of two
