@@ -1,3 +1,10 @@
+# Replacement of RSA certificates with ECC certificates – Switchover date
+In our previous note (see "Applet 1.7 eID cards with ECC certificates" ) it was announced that it would be possible for citizens to replace the certificates on their old cards (with RSA keys and RSA certificates) with the most recent type of ECC certificate . This note also described all the technical details you might need to prepare your systems for this.
+With this note we wish to inform you that the changes announced at that time will go live on 11/09/2023.
+
+The official announcement of this change can be found on the forum at [eid-middleware-dev](https://groups.google.com/g/eid-middleware-dev/c/6a7X2_5bDTQ)
+
+
 # Applet 1.7 eID cards with ECC certificates
 Applet 1.7 cards that will be re-keyed will now get certificates (authentication and non-repudiation) signed by citizen and foreigner CA’s that have an EC key, and which in turn will be signed by an EC Belgian Root CA. 
 
