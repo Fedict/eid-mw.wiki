@@ -109,9 +109,10 @@ ways:
 - Using mutual SSL: The user may install the eID software on their OS,
   so the webbrowser can use it. Once this has been done, they can
   authenticate themselves against a server which asks for a certificate
-  under one of the [Belgian](https://repository.eidpki.belgium.be) root
-  [certificates](https://repository.eid.belgium.be). This approach is
-  used by [CSAM](https://www.csam.be), the Belgian federal
+  under one of the Belgian root certificates; download URLs for these
+  certificates exist for [applet 1.8 cards](https://repository.eidpki.belgium.be)
+  and for [older cards](https://repository.eid.belgium.be). This approach
+  is used by [CSAM](https://www.csam.be), the Belgian federal
   authentication service. Since the authentication certificate contains
   the user's name and national registry number, this information is
   available to applications that use this method of authenticating.
